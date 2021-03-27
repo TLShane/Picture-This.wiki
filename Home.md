@@ -1,4 +1,5 @@
 app/Team name: Picture-This
+
 Patrick Amons, Wes Ford, Tristan Lawler, Jacob Nash
 
 Purpose: Our app will allow a user to import, edit, and draw on photos from their camera rolls. Users will be able to select from a variety of colors and other tools that allow them to annotate images and save the final product back to their camera rolls, either as a new image or as a replacement of the previous one. 
